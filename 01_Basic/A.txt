@@ -1,0 +1,223 @@
+# Python
+
+--> Popular programming language
+
+# History
+
+--> Created by Guido van Rossum (1991)
+
+# Uses 
+
+--> Web dev, Software development, maths, system scripting
+
+# Features
+
+--> Cross platform nature
+--> simple syntax with less code
+--> Interpreter based
+--> follows procedural way / object-oriented way / functional way
+--> More readable
+
+# Installation
+
+--> CMD : python --version
+
+--> import sys
+    print(sys.version)
+
+--> CMD : python / py 
+    CMD : exit()
+
+# Execution:
+
+--> python file_name.py
+
+# Syntax:
+
+--> Indentation: Used to indicate a block of code
+--> Variable: var is created when you assign a value to it
+--> Comment: # single Comment / """ MultiLine Comment """
+
+# Variable:
+
+--> Container for storing data values
+
+# Data Type: type()
+
+--> Text Type:	str
+--> Numeric Types:	int, float, complex
+--> Sequence Types:	list, tuple, range
+--> Mapping Type:	dict
+--> Set Types:	set, frozenset
+--> Boolean Type:	bool
+--> Binary Types:	bytes, bytearray, memoryview
+--> None Type:	NoneType
+
+# Number:
+
+--> int (+ , 0 , -)
+--> float (decimal)
+--> complex (img part)
+
+# Casting:
+
+--> int() , float() , str()
+
+# Boolean:
+
+--> True :
+--> False : () [] {} "" 0 None
+
+# Operator:
+
+--> Arithmetic operators (+,-,*,/,%,**,//)
+--> Assignment operators (=,+=,-=,*=,/=,%=,**=,//=,&=,|=,^=,>>=,<<=:=)
+--> Comparison operators (==,!=,<,>,<=,>=)
+--> Logical operators (and , or , not)
+--> Identity operators (is , is not)
+--> Membership operators (in , not in)
+--> Bitwise operators (&, |, ^, ~, <<, >>)
+
+# Cnd Statement:
+
+--> If
+    if cnd:
+       print()
+
+    if cnd : print()
+
+--> Elif
+    if cnd:
+       print()
+    elif cnd:
+       print()
+
+--> If-else
+    if cnd:
+       print()
+    else
+       print()
+
+--> Ternery Operator
+    print() if cnd else print()
+
+--> Nested if
+     if cnd:
+       print()
+       if cnd:
+          print()
+       else:
+          print()
+
+--> Grouping of condtion
+    cnd and cnd 
+    cnd or cnd
+    not cnd
+
+# Loops
+
+--> While
+    i = 1 
+    while cnd:
+      print()
+      i += 1
+
+    i = 1 
+    while cnd:
+      print()
+      i += 1
+    else:
+      print()
+
+--> For
+    for i in (data)
+     print()
+
+    for i in (data)
+     print()
+    else
+     print()
+
+    # 0 to n-1
+    for i in range(n) 
+     print()
+ 
+    # a to b-1 increment by 1
+    for i in range(a,b)
+     print()
+
+    # a to b-1 increment by c
+    for i in range(a,b,c)
+     print() 
+
+--> Nested for Loops
+    for x in (data)
+     for y in (data)
+      print(x,y)
+
+# break and continue
+
+# Pass Statement
+    if cnd:
+      pass
+    
+    for x in (data)
+      pass
+    
+# function
+
+--> block of code runs when it is called
+--> parameter 
+--> Arguments
+
+--> denination Syntax
+    def fnx_name():
+     print()
+
+    def fnx_name():
+     return exp;
+
+    def fnx_name(para):
+     print()
+
+--> Fnx call5
+    fnx_name(arg)
+
+# Paraeter and Arguments
+
+# String 
+
+# Array
+
+--> Syntax
+    Array_name = ["value1", "value2", ...]
+
+--> Method 
+    len : length of Array
+    append : add to Array
+    pop : remove from Array
+    remove : remove from Array
+
+# File Open
+
+--> It is an important part of any web application
+--> CRUD operation
+--> Method
+    1) open() : to open file 
+    - open(file_name,mode)
+    - mode (r,a,w,x,t,b)
+
+    2) read() : to read file
+
+    3) readline() : to read one line 
+
+    4) close() : to close file
+
+    5) write() : to write in the file
+
+    6) import os 
+       os.remove() : to remove file 
+       os.path.exists() : check if there
+       os.rmdir() : to remove folder
+
+# Try Except
